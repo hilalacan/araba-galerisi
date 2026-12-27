@@ -1,0 +1,5 @@
+[
+  { "id": 1, "marka": "Toyota", "model": "Corolla", "fiyat": 1250000 },
+  { "id": 2, "marka": "Renault", "model": "Clio", "fiyat": 980000 },
+  { "id": 3, "marka": "Volkswagen", "model": "Golf", "fiyat": 1520000 }
+]
